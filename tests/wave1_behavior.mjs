@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { createTodoDrafts } from '../src/components/notes/empireTodoDrafts.ts';
+import { createTodoDrafts } from './support/legacyTodoDrafts.ts';
 import { createBlankEmpireTodo, empireTodoProgress, EMPIRE_TODO_STATUSES } from '../src/components/notes/empireTodoModel.ts';
 import { fileTimestamp } from '../src/components/common/fileTimestamp.ts';
 import { logStatus } from '../src/components/common/logStatus.ts';

@@ -1,4 +1,4 @@
-import { createBlankEmpireTodo, type EmpireTodoItem, type EmpireTodoSaveResponse } from "./empireTodoModel.ts";
+import { createBlankEmpireTodo, type EmpireTodoItem, type EmpireTodoSaveResponse } from "../../src/components/notes/empireTodoModel.ts";
 
 export const TODO_TEXT_FIELDS = ["title", "summary", "detailedContext", "whyItMatters", "currentState", "nextActions", "dependencies", "acceptanceCriteria", "notes"] as const;
 export type TodoTextField = typeof TODO_TEXT_FIELDS[number];

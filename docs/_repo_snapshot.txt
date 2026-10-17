@@ -194,7 +194,6 @@ src/components/agents/RouterHealthPanel.tsx
 src/components/agents/agentModel.ts
 src/components/common/ArtifactListPanel.tsx
 src/components/common/LogsDrawer.tsx
-src/components/common/ProgressRail.tsx
 src/components/common/SplitTextPanel.tsx
 src/components/common/SystemStateShell.tsx
 src/components/common/copyText.ts
@@ -205,13 +204,11 @@ src/components/common/logStatus.ts
 src/components/common/o2Client.ts
 src/components/common/o2Contract.ts
 src/components/common/o2Files.ts
-src/components/common/progressRail.css
 src/components/common/useArtifactStore.ts
 src/components/common/useGovernedRecordNote.ts
 src/components/notes/BlueprintWorkspace.tsx
 src/components/notes/MyNotesScratchpad.tsx
 src/components/notes/O2KnowledgeWorkspace.tsx
-src/components/notes/empireTodoDrafts.ts
 src/components/notes/empireTodoModel.ts
 src/components/notes/myNotesApi.ts
 src/components/notes/o2KnowledgeApi.ts
@@ -280,6 +277,7 @@ tests/runtime_readiness_test.mjs
 tests/sentinel_behavior.mjs
 tests/sentinel_episodes_behavior.mjs
 tests/sentinel_render.mjs
+tests/support/legacyTodoDrafts.ts
 tests/verify_agents_architecture_contract.mjs
 tests/verify_change_guardian_policy.mjs
 tests/verify_ci_workflow_contract.mjs

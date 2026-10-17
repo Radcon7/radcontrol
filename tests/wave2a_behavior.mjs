@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {momentum,unassessed} from '../src/components/overview/workModel.ts';
-import {createTodoDrafts} from '../src/components/notes/empireTodoDrafts.ts';
+import {createTodoDrafts} from './support/legacyTodoDrafts.ts';
 import {createBlankEmpireTodo,empireTodoProgress,empireTodoLane} from '../src/components/notes/empireTodoModel.ts';
 const row={id:'one',title:'Outcome',area:'RCE',kind:'finite',status:'active',phase:'Prepare',nextMove:'Review result',blocker:'',progress:unassessed(),reviewedAt:'2026-09-20T00:00:00Z',lastMovementAt:'',pinned:false};
 test('assessed progress requires operator basis and date, never task counts',()=>{
